@@ -1,0 +1,48 @@
+# Local editors and generated files
+.vscode/
+.idea/
+*.iml
+*.sw[a-z]
+.DS_Store
+Thumbs.db
+_site/
+*.log
+
+# Local environment files. Commit templates with placeholders only.
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Local secrets, OCI configuration, and Oracle Database wallets
+.private/
+.secrets/
+.oci/
+.ssh/
+.netrc
+id_rsa
+id_ed25519
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.sso
+[Ww]allet_*/
+[Ww]allet_*.zip
+
+# Oracle Database dumps and Terraform state, plans, and local variables
+*.dmp
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+
+# Local dependencies and notebook artifacts
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+node_modules/
